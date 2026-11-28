@@ -14,8 +14,7 @@ Our guiding idea: **legacy systems stay as they are, but everything that integra
 | [JLegMed](https://github.com/jexxa-projects/JLegMed) | Semantic bridging of legacy and modern systems (Java) | In production for 3 year |
 | [DigiSpine](https://github.com/jexxa-projects/DigiSpine) | Digital backbone connecting business domains via domain events | In production for 1 year |
 | [CLegMed](https://github.com/jexxa-projects/CLegMed) | C++23 counterpart to JLegMed | In development |
-| [JexxaAdapters](https://github.com/jexxa-projects/JexxaAdapters) | Reusable infrastructure adapters and integration patterns | Supporting library |
-| [ESPAdapters](https://github.com/jexxa-projects/ESPAdapters) | Event streaming (Apache Kafka) adapters | Supporting library |
+| [JexxaAdapters](https://github.com/jexxa-projects/JexxaAdapters) | Reusable infrastructure adapters and integration patterns (S3, Kafka, JDBC, JMS, ...) | Supporting library |
 | [Addend](https://github.com/jexxa-projects/Addend) | Domain annotations for DDD | Supporting library |
 | [JexxaTutorials](https://github.com/jexxa-projects/JexxaTutorials) | Tutorials and sample projects | Documentation |
 | [JexxaArchetypes](https://github.com/jexxa-projects/JexxaArchetypes) | Maven archetypes for a quick start | Tooling |
